@@ -1,37 +1,37 @@
 {
-  "updated": "2026-11-29T08:19:24.964Z",
+  "updated": "2026-11-29T17:04:40.879Z",
   "slots": [
     {
       "label": "Nu",
-      "time": "2026-11-29T08:00:00Z",
-      "temp": 2,
-      "desc": "Mest klart",
-      "emoji": "🌤️",
-      "wind": 9,
-      "wdir": 181,
-      "wdirText": "S",
-      "rain": 0
-    },
-    {
-      "label": "kl 12",
-      "time": "2026-11-29T11:00:00Z",
-      "temp": 2,
+      "time": "2026-11-29T17:00:00Z",
+      "temp": 3,
       "desc": "Växlande molnighet",
       "emoji": "⛅",
-      "wind": 8,
-      "wdir": 176,
+      "wind": 9,
+      "wdir": 175,
       "wdirText": "S",
       "rain": 0
     },
     {
-      "label": "kl 15",
-      "time": "2026-11-29T14:00:00Z",
-      "temp": 3,
+      "label": "kl 21",
+      "time": "2026-11-29T20:00:00Z",
+      "temp": 4,
       "desc": "Halvklart",
       "emoji": "⛅",
-      "wind": 9,
-      "wdir": 174,
+      "wind": 10,
+      "wdir": 187,
       "wdirText": "S",
+      "rain": 0
+    },
+    {
+      "label": "kl 0",
+      "time": "2026-11-29T23:00:00Z",
+      "temp": 4,
+      "desc": "Mulet",
+      "emoji": "☁️",
+      "wind": 9,
+      "wdir": 196,
+      "wdirText": "SSV",
       "rain": 0
     }
   ]
