@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-04T05:41:06.025Z",
+  "updated": "2026-12-04T17:38:46.466Z",
   "weekday": true,
   "restaurants": [
     {
       "name": "Sjukhusrestaurangen",
-      "dish": "BBQ-kryddad kycklinglårfilé, potatisgratäng",
-      "extra": "🌿 Pastagratäng med svamp och soltorkad tomat",
+      "dish": "Lasagne",
+      "extra": "🌿 Vårrullar, kall sweet chilisås, ris",
       "price": "",
       "hours": "11:15–13:30"
     },
