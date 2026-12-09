@@ -1,38 +1,38 @@
 {
-  "updated": "2026-12-09T06:56:55.681Z",
+  "updated": "2026-12-09T22:12:06.879Z",
   "slots": [
     {
       "label": "Nu",
-      "time": "2026-12-09T07:00:00Z",
-      "temp": -3,
-      "desc": "Mest klart",
-      "emoji": "🌤️",
-      "wind": 1,
-      "wdir": 41,
-      "wdirText": "NO",
+      "time": "2026-12-09T22:00:00Z",
+      "temp": 4,
+      "desc": "Växlande molnighet",
+      "emoji": "⛅",
+      "wind": 5,
+      "wdir": 204,
+      "wdirText": "SSV",
       "rain": 0
     },
     {
-      "label": "kl 11",
-      "time": "2026-12-09T10:00:00Z",
-      "temp": -1,
-      "desc": "Halvklart",
-      "emoji": "⛅",
-      "wind": 1,
-      "wdir": 59,
-      "wdirText": "ONO",
-      "rain": 0
+      "label": "kl 2",
+      "time": "2026-12-10T01:00:00Z",
+      "temp": 5,
+      "desc": "Mulet",
+      "emoji": "☁️",
+      "wind": 6,
+      "wdir": 204,
+      "wdirText": "SSV",
+      "rain": 0.1
     },
     {
-      "label": "kl 14",
-      "time": "2026-12-09T13:00:00Z",
-      "temp": 2,
-      "desc": "Halvklart",
-      "emoji": "⛅",
-      "wind": 3,
-      "wdir": 89,
-      "wdirText": "O",
-      "rain": 0
+      "label": "kl 5",
+      "time": "2026-12-10T04:00:00Z",
+      "temp": 4,
+      "desc": "Mulet",
+      "emoji": "☁️",
+      "wind": 4,
+      "wdir": 254,
+      "wdirText": "VSV",
+      "rain": 0.1
     }
   ]
 }
