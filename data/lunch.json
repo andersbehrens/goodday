@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-09T18:37:51.722Z",
+  "updated": "2026-12-10T20:29:53.774Z",
   "weekday": true,
   "restaurants": [
     {
       "name": "Sjukhusrestaurangen",
-      "dish": "Färsruta med fetaost, tzatziki, klyftpotatis",
-      "extra": "🌿 Blomkålsgryta med kokosmjölk, bulgur",
+      "dish": "Fisksoppa Gunilla, aioli",
+      "extra": "🌿 Champinjonsoppa med vitlök",
       "price": "",
       "hours": "11:15–13:30"
     },
