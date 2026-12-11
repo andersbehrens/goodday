@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-10T20:29:53.774Z",
+  "updated": "2026-12-11T21:38:07.741Z",
   "weekday": true,
   "restaurants": [
     {
       "name": "Sjukhusrestaurangen",
-      "dish": "Fisksoppa Gunilla, aioli",
-      "extra": "🌿 Champinjonsoppa med vitlök",
+      "dish": "Schnitzel, champinjonsås, stekt potatis",
+      "extra": "🌿 Vegetarisk Schnitzel, champinjonsås, stekt potatis",
       "price": "",
       "hours": "11:15–13:30"
     },
