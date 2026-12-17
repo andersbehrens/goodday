@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-16T15:44:30.838Z",
+  "updated": "2026-12-17T11:24:24.044Z",
   "weekday": true,
   "restaurants": [
     {
       "name": "Sjukhusrestaurangen",
-      "dish": "Pannbiff, gräddsås, potatis",
-      "extra": "🌿 Chili sin carne, ris",
+      "dish": "Kycklingsoppa med citron och timjan",
+      "extra": "🌿 Svamp – och bönbiff, örtrostade rotfrukter, mangochutneysås",
       "price": "",
       "hours": "11:15–13:30"
     },
