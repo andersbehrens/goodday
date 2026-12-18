@@ -1,36 +1,36 @@
 {
-  "updated": "2026-12-17T23:45:40.844Z",
+  "updated": "2026-12-18T04:04:32.959Z",
   "slots": [
     {
       "label": "Nu",
-      "time": "2026-12-18T00:00:00Z",
-      "temp": 2,
-      "desc": "Dimma",
-      "emoji": "🌫️",
-      "wind": 1,
-      "wdir": 14,
-      "wdirText": "NNO",
-      "rain": 0
-    },
-    {
-      "label": "kl 4",
-      "time": "2026-12-18T03:00:00Z",
+      "time": "2026-12-18T04:00:00Z",
       "temp": 2,
       "desc": "Dimma",
       "emoji": "🌫️",
       "wind": 2,
-      "wdir": 65,
+      "wdir": 67,
       "wdirText": "ONO",
       "rain": 0
     },
     {
-      "label": "kl 7",
-      "time": "2026-12-18T06:00:00Z",
-      "temp": 2,
+      "label": "kl 8",
+      "time": "2026-12-18T07:00:00Z",
+      "temp": 3,
       "desc": "Mulet",
       "emoji": "☁️",
-      "wind": 2,
-      "wdir": 99,
+      "wind": 3,
+      "wdir": 71,
+      "wdirText": "ONO",
+      "rain": 0
+    },
+    {
+      "label": "kl 11",
+      "time": "2026-12-18T10:00:00Z",
+      "temp": 4,
+      "desc": "Mulet",
+      "emoji": "☁️",
+      "wind": 5,
+      "wdir": 82,
       "wdirText": "O",
       "rain": 0
     }
