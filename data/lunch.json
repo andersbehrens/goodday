@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-21T12:31:15.621Z",
+  "updated": "2026-12-22T12:21:11.070Z",
   "weekday": true,
   "restaurants": [
     {
       "name": "Sjukhusrestaurangen",
-      "dish": "Kycklingwok i sötsur sås, ris",
-      "extra": "🌿 Tortellinigratäng med broccoli, gröna linser och ostsås",
+      "dish": "Fiskgratäng med tomat, curry och vitlök, potatis",
+      "extra": "🌿 Linsgryta med fetaost, grönsaksris",
       "price": "",
       "hours": "11:15–13:30"
     },
