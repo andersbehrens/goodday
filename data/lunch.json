@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-24T12:02:50.573Z",
+  "updated": "2026-12-25T11:53:44.679Z",
   "weekday": true,
   "restaurants": [
     {
       "name": "Sjukhusrestaurangen",
-      "dish": "Julafton",
+      "dish": "Juldagen",
       "extra": "🌿 Stängt",
       "price": "",
       "hours": "11:15–13:30"
